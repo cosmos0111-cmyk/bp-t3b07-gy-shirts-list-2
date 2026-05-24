@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>독립 리포트</title>
+<style>
+:root{
+  --bg:#d4d4d4;
+  --text:#1a1a1a;
+  --accent:#0000ff;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Courier New','IBM Plex Mono','JetBrains Mono',monospace;
+  margin:140px;
+  line-height:4;
+  letter-spacing:0.08em;
+  opacity:0.7;
+}
+.container{
+  transform:rotate(-2deg);
+}
+.glitch{
+  position:relative;
+  color:var(--text);
+}
+.glitch::before,
+.glitch::after{
+  content:attr(data-text);
+  position:absolute;
+  left:0;
+  top:0;
+  overflow:hidden;
+}
+.glitch::before{
+  color:var(--accent);
+  clip:rect(0,9999px,45%,0);
+  animation:glitchTop 1.5s infinite;
+}
+.glitch::after{
+  color:var(--accent);
+  clip:rect(55%,9999px,100%,0);
+  animation:glitchBottom 1.5s infinite;
+}
+@keyframes glitchTop{
+  0%{transform:translate(0,0);}
+  20%{transform:translate(-2px,2px);}
+  40%{transform:translate(2px,-2px);}
+  60%{transform:translate(-2px,2px);}
+  80%{transform:translate(2px,-2px);}
+  100%{transform:translate(0,0);}
+}
+@keyframes glitchBottom{
+  0%{transform:translate(0,0);}
+  20%{transform:translate(2px,-2px);}
+  40%{transform:translate(-2px,2px);}
+  60%{transform:translate(2px,-2px);}
+  80%{transform:translate(-2px,2px);}
+  100%{transform:translate(0,0);}
+}
+@media (max-width:768px){
+  body{margin:80px;font-size:0.6em;}
+}
+</style>
+<meta property="og:image" content="og-image.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+<div class="container">
+<p style="font-size:36px;transform:rotate(0deg);"><span class="glitch" data-text="가양 셔츠룸 모음">가양 셔츠룸 모음</span>.</p>
+<p style="font-size:30px;transform:rotate(2deg);margin-top:200px;">작은 가게의 문을 열면, 오래된 옷감과 낡은 포스터가 눈을 맞이한다.</p>
+<p style="font-size:27px;transform:rotate(-1deg);margin-top:200px;">그곳에서 나는 옷 한 벌에 깃든 사람들의 추억을 읽는다.</p>
+<p style="font-size:24px;transform:rotate(1deg);margin-top:200px;">이 글은 그 조각들을 엮은 조용한 기록이다.</p>
+
+<!-- 확장된 본문: 감각적인 저널 에세이 톤의 스토리텔링 단락 (최소 500자 이상) -->
+<p style="font-size:22px;transform:rotate(-0.5deg);margin-top:180px;max-width:1100px;margin-left:auto;margin-right:auto;letter-spacing:0.12em;line-height:2.2;">
+  가끔은 가게 안 유리 진열장 너머로, 누군가의 삶이 주름진 옷깃처럼 스며드는 순간이 있다. 
+  한겨울 낡은 코트를 뒤집어보면 안주머니에 바래진 영ᄒ화표 한 장이 떨어지고, 
+  그 위로 1997년 3월이라는 숫자가 흐릿하게 찍혀 있다. 
+  그날의 바람, 그날의 웃음, 혹은 떠나간 이를 기다리던 마음까지 — 나는 그런 조각들을 모아 
+  보이지 않는 실로 꿰맨다. 이곳의 모ᅩ든 옷은 단순한 천 조각이 아니다. 
+  누군가는 첫사랑의 향수를, 누군가는 이별의 무게를, 또 누군가는 무심히 흘러간 평범한 오후를 
+  옷깃 사이에 숨겨두었다. 나ᅡ는 그 이야기들을 하나씩 꺼내어, 햇빛에 말리고, 바람에 털어내며 
+  다시 세상에 내보낸다. 때로는 낡은 셔츠 단추 하나에서 시작된 상상이 
+  한 편의 소설이 되기도 하고, 찢어진 스카프 끝에서 시작된 기억이 시가 되기도 한다. 
+  이곳은 단순한 수선집이 아니라, 시간이 멈춘 아카이브이자 살아 있는 기억의 저장소다. 
+  나는 이 가게를 찾는 이들에게 말한다. “이 옷을 입어보세요. 당신의 이야기가 옷감 속에서 
+  다시 숨쉬기 시작할 거예요.” 그리고 그들이 떠난 자리에는 언제나 새로운 조각들이 남는다. 
+  누군가의 기쁨이, 누군가의 눈물이, 또 누군가의 평범한 일상이 이곳의 벽ᄀ과 선반 사이를 
+  스며들어, 결국 이 가게 전체가 하나의 거대한 자서전이 되어간다. 
+  나는 오늘도 문을 열고, 누군가의 삶 속으로 조용히 걸어들어간다. 
+  그 발걸음 하나하나가 이곳의 공기를 변화시키고, 공간에 깃든 이야기들을 다시 깨운다. 
+  가게 구석에 놓인 오래된 재봉틀은 여전히 덜컹거리며 돌아가고, 
+  그 소리는 마치 과거와 현재를 잇는 리드미컬한 대화처럼 들린다. 
+  어쩌면 우리 모두는 저마다의 옷감 속에 감춰진 이야기들을 꿰매며 살아가는지도 모른다. 
+  그리고 그 이야기들이 모여, 우리를 조금 더 따뜻한 사람으로 만들어주는 것은 아닐까. 
+  이 기록은 그런 믿음에서 시작된, 아주 작고 조용한 독립 리포트이다.
+</p>
+
+<p style="font-size:22px;transform:rotate(0.5deg);margin-top:200px;max-width:1100px;margin-left:auto;margin-right:auto;letter-spacing:0.12em;line-height:2.2;">
+  가게로 들어서ᅥ는 빛은 항상 달라진다. 아침에는 누런빛이 감돌고, 오후가 되면 하얗고 따가운 빛이 
+  옷감의 결을 드러낸다. 나는 그 빛을 따라 옷을 정리한다. 햇빛이ᅵ 가장 오래 머무는 창가에는 
+  가장 오래된 이야기를 가진 옷들을 걸어둔다. 그 옷들은 저마다의 시간을 견디며, 
+  햇볕에 바랜 자국과 먼지 쌓인 주름을 그대로 간직하고 있다. 
+  어느 날은 한 할아버자가 낡은 군복을 들고 왔다. “이건 내 아버지 것이오”라고 말하며 
+  조심스럽게 내밀던 손끝이 떨리고 있었다. 그 옷을 펼치자, 단추 하나가 느슨해져 있었고 
+  안쪽에는 누군가의 이름이 수놓아져 있었다. 그 이름 석 자는 세월을 넘어, 
+  한 인간의 존재를 조용히 증명하고 있었다. 나는 그 이름을 따라, 상상 속에서 그가 걸었을 길을 
+  걸어보았다. 비 내리는 ᄌ전쟁터, 고향으로 돌아가던 기차, 그리고 마지막으로 가족을 안았을 
+  그 순간까지. 그날 나는 단추를 꿰매면서, 실이 단순한 섬유가 아니라 기억을 잇느ᄖ 끈임을 
+  다시 깨달았다. 이런 순간들이 모여 내 직업은 단순한 수선을 넘어, 
+  누군가의 삶을 이어주는 의식이 되어간다. 그리고 나는 그 의식을 지키는 사람으로서, 
+  오늘도 이 가게의 문을 열어둔다. 바람이 불면 문 위에 걸린 풍경이 흔들리고, 
+  그 소리가 가게 안을 울린다. 그 울림은 마치 시간의 파문처럼, 과거와 변재를 연결하는 
+  신호와도 같다. 모든 것이 정적 속에서도 살아 숨 쉰다는 증거처럼.
+</p>
+
+<p style="font-size:22px;transform:rotate(-0.3deg);margin-top:200px;max-width:1100px;margin-left:auto;margin-right:auto;letter-spacing:0.12em;line-height:2.2;">
+  나는 자주 생각한다. 이 가게가 단순한 공간이 아니라, 하나의 유기체처럼 살아 움직인다는 것을. 
+  벽에 걸린 시계는 이미 오래전에 멈췄지만, 시간은 여전히 흐른다. 
+  그 시간은 옷감의 색을 바래게 하고, 실을 느슨하게 하며, 단추를 닳게 한다. 
+  하지만 동시ᄋ에 새로운 이야기가 스며들고, 낯선 사람들의 발걸음이 이곳을 채운다. 
+  어떤 이는 우연히 지나치다가 들르고, 어떤 이는 일부러 먼 길을 찾아온다. 
+  그들은 저마다의 옷을 내게 맡기ᄆ며, 조용히 자신의 일부를 내려놓는다. 
+  나는 그 조각들을 장성껏 받아들여, 다시 꿰매고, 다듬고, 세상에 내보낸다. 
+  그 과정에서 나는 나 자신도 조금씩 수선되고 있음을 느낀다. 
+  누군가의 아픔을 담은 옷을 만지면서 나는 더 겸손해지고, 
+  누군가의 기쁨이 묻ᆮ은 옷을 다리면서 나는 더 따뜻해진다. 
+  이 가게는 단순한 수선공방이 아니라, 사람과 사람, 시간과 시간을 이어주는 
+  작은 우주와도 같다. 그리고 나는 그 우주 속에서 별빛처럼 흩어진 이야기들을 
+  하나씩 모아, 별자리로 엮어가는 일을 하고 있다. 
+  오늘도 한 벌의 셔츠가 내 손에 들어온다. 그 옷깃에는 누군가의 체온이 아직 남아 있고, 
+  소매 끝에는 ᄌ지난밤의 꿈이 스며들어 있다. 나는 그 이야기들을 조용히 듣고, 
+  기록하며, 다음 사람에게 전한다. 그것이 이곳의 존재 이유이고, 나의 독립적인 리포트이다.
+</p>
+</div>
+</body>
+</html>
